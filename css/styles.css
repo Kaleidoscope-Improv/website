@@ -861,16 +861,7 @@ a {
     }
 }
 
-.fade-in {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
 
-.fade-in.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
 
 /* Responsive */
 @media (max-width: 900px) {
@@ -1010,10 +1001,5 @@ a {
         display: none;
     }
 
-    /* Disable animation on mobile to prevent elements failing to intersect and appearing as white space */
-    .fade-in {
-        opacity: 1 !important;
-        transform: none !important;
-        transition: none !important;
-    }
+
 }

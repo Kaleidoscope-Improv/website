@@ -10,7 +10,6 @@ const REVIEWS_SHEET_ID = '2PACX-1vR_ORGP_ysVDqfLrn3inGl0DtrBCbMfqZDUtUJaoC3dMSg7
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. UI Setup
-    setupIntersectionObservers();
     setupKaleidoText();
     // document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -341,9 +340,6 @@ async function fetchShows() {
         // Update Structured Data for Google Rich Results
         updateStructuredData(shows);
 
-        // Trigger animations for dynamically injected content
-        setTimeout(setupIntersectionObservers, 100);
-
     } catch (error) {
         console.warn("Error fetching shows from Google Sheets, using fallback data:", error);
         renderFallbackShows();
@@ -418,9 +414,6 @@ function renderFallbackShows() {
 
     // Update Structured Data for Google Rich Results
     updateStructuredData(dummyShows);
-
-    // Trigger animations for manually injected content
-    setTimeout(setupIntersectionObservers, 100);
 }
 
 // --- Reviews ---
@@ -547,26 +540,4 @@ function setupKaleidoText() {
     });
 }
 
-function setupIntersectionObservers() {
-    const faders = document.querySelectorAll('.fade-in');
 
-    const appearOptions = {
-        threshold: 0.15,
-        rootMargin: "0px 0px -50px 0px"
-    };
-
-    const appearOnScroll = new IntersectionObserver(function (entries, observer) {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting) {
-                return;
-            } else {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, appearOptions);
-
-    faders.forEach(fader => {
-        appearOnScroll.observe(fader);
-    });
-}
