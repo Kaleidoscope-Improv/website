@@ -223,6 +223,19 @@ a {
     box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
 }
 
+.btn-outline {
+    background: transparent;
+    border: 1.5px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(2, 112, 75, 0.2);
+}
+
 .btn-lg {
     padding: 1rem 2.5rem;
     font-size: 1rem;
@@ -692,6 +705,86 @@ a {
     gap: 0.5rem;
 }
 
+/* Get Involved Section */
+.involve-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.involve-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    background: var(--bg-darker);
+    border-left: 4px solid var(--primary);
+    transition: var(--transition-normal);
+}
+
+.involve-card-auditions {
+    border-left-color: var(--secondary);
+}
+
+.involve-card:hover {
+    border-left-color: var(--accent);
+}
+
+.involve-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.involve-header h3 {
+    margin-bottom: 0;
+    font-size: 1.6rem;
+    font-family: 'Glacial Indifference', sans-serif;
+    font-weight: 700;
+}
+
+.involve-header .involve-badge {
+    display: inline-block;
+    padding: 0.25rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-family: var(--font-label);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    background: rgba(2, 112, 75, 0.1);
+    color: var(--primary);
+}
+
+.involve-header .involve-badge-tbd {
+    background: rgba(168, 222, 234, 0.35);
+    color: #0b4f5c;
+}
+
+.involve-content p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1.75rem;
+}
+
+.involve-content p a {
+    color: var(--primary);
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+.involve-content p a:hover {
+    color: var(--accent);
+}
+
+.involve-action .btn {
+    text-align: center;
+}
+
 /* Cast Section */
 .cast-grid {
     display: grid;
@@ -866,6 +959,10 @@ a {
 /* Responsive */
 @media (max-width: 900px) {
     .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .involve-grid {
         grid-template-columns: 1fr;
     }
 

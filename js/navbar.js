@@ -9,6 +9,7 @@ class SiteNavbar extends HTMLElement {
                 <ul class="nav-links">
                     <li><a href="index.html#about" class="nav-link">About</a></li>
                     <li><a href="index.html#shows" class="nav-link">Upcoming Shows</a></li>
+                    <li><a href="index.html#get-involved" class="nav-link">Get Involved</a></li>
                     <li><a href="index.html#reviews-iframe" class="nav-link">Reviews</a></li>
                     <li><a href="index.html#cast" class="nav-link">The Company</a></li>
                     <li><a href="https://kaleidoscope-improv.us17.list-manage.com/subscribe?u=deb83251866b51d2f963230ce&id=e0cdb9cdbc"
